@@ -1,0 +1,704 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>아름다운 땅에서 — 2026년 9월 기도편지</title>
+
+
+<meta property="og:title" content="아름다운 땅에서 — 2026년 9월 기도편지">
+<meta property="og:description" content="스리랑카 정승훈·이주연 선교사의 2026년 9월 기도편지입니다.">
+<meta property="og:image" content="image/2026-05/Screenshot_20260704_152649_KakaoTalk.jpg">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Nanum+Pen+Script&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --paper:#F2F4EE;
+    --paper-shadow:#00000014;
+    --ink:#1E2A3A;
+    --muted:#66707A;
+    --stripe-red:#B23A2E;
+    --stripe-blue:#2C4870;
+    --stamp:#B23A2E;
+    --serif:'Nanum Myeongjo', 'Noto Serif KR', serif;
+    --sans:-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Pretendard', sans-serif;
+    --mono:'IBM Plex Mono', monospace;
+    --script:'Nanum Pen Script', cursive;
+  }
+
+  *{ box-sizing:border-box; }
+
+  .print-toolbar{
+    position:sticky; top:0; z-index:20; display:flex; justify-content:center;
+    padding:12px; background:#263345; color:#fff; font:13px var(--sans);
+  }
+  .print-toolbar button{
+    border:0; border-radius:4px; padding:10px 18px; background:#fff; color:#1E2A3A;
+    font:600 14px var(--sans); cursor:pointer;
+  }
+
+  body{
+    margin:0;
+    background:#DCDFD6;
+    font-family:var(--sans);
+    color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+  }
+
+  .airmail-border{
+    height:10px;
+    background: repeating-linear-gradient(
+      135deg,
+      var(--stripe-red) 0 12px,
+      #ffffff 12px 16px,
+      var(--stripe-blue) 16px 28px,
+      #ffffff 28px 32px
+    );
+  }
+
+  .page{
+    max-width:210mm;
+    min-height:297mm;
+    margin:0 auto;
+    background:var(--paper);
+    box-shadow:0 8px 30px var(--paper-shadow);
+    padding:18mm 17mm 20mm;
+    position:relative;
+  }
+
+  /* 상단: PAR AVION 배지 + 소인 스탬프 */
+  .letterhead{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    margin-bottom:22px;
+  }
+
+  .airmail-badge{
+    font-family:var(--mono);
+    font-size:10px;
+    letter-spacing:1.5px;
+    color:var(--stripe-blue);
+    border:1px solid var(--stripe-blue);
+    padding:5px 9px;
+    text-transform:uppercase;
+    line-height:1.5;
+  }
+
+  .postmark{
+    width:66px;
+    height:66px;
+    border-radius:50%;
+    border:2px solid var(--stamp);
+    outline:1px solid var(--stamp);
+    outline-offset:3px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    transform:rotate(-9deg);
+    mix-blend-mode:multiply;
+    color:var(--stamp);
+    text-align:center;
+    flex-shrink:0;
+  }
+  .postmark .country{
+    font-family:var(--mono);
+    font-size:8px;
+    letter-spacing:0.5px;
+    font-weight:500;
+  }
+  .postmark .date{
+    font-family:var(--mono);
+    font-size:10px;
+    font-weight:500;
+    margin-top:2px;
+  }
+  .postmark .kind{
+    font-family:var(--mono);
+    font-size:7px;
+    letter-spacing:0.5px;
+    margin-top:2px;
+  }
+
+  /* 제목 영역 */
+  .title-block{
+    margin-bottom:22px;
+  }
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:10px;
+    color:var(--muted);
+    letter-spacing:0.5px;
+    margin-bottom:7px;
+  }
+  h1{
+    font-family:var(--serif);
+    font-weight:800;
+    font-size:25px;
+    line-height:1.3;
+    margin:0 0 10px;
+  }
+  .sender{
+    font-size:12px;
+    color:var(--muted);
+    display:flex;
+    align-items:center;
+    gap:8px;
+  }
+  .sender .rule{
+    width:24px;
+    height:1px;
+    background:var(--stripe-red);
+  }
+
+  /* 인사말 */
+  .greeting{
+    font-family:var(--serif);
+    font-style:italic;
+    font-size:13.5px;
+    line-height:1.8;
+    color:var(--ink);
+    border-left:2px solid var(--stripe-blue);
+    padding-left:13px;
+    margin:0 0 28px;
+  }
+
+  /* 소식 섹션 */
+  .entry{
+    margin-bottom:28px;
+    padding-bottom:24px;
+    border-bottom:1px dashed #C9CDC0;
+    opacity:0;
+    transform:translateY(10px);
+    transition:opacity .6s ease, transform .6s ease;
+  }
+  .entry.visible{
+    opacity:1;
+    transform:translateY(0);
+  }
+  .entry:last-of-type{
+    border-bottom:none;
+  }
+  .entry h2{
+    font-family:var(--serif);
+    font-weight:700;
+    font-size:16.5px;
+    margin:0 0 8px;
+    padding-left:10px;
+    border-left:3px solid var(--stripe-red);
+    line-height:1.4;
+  }
+  .entry p{
+    font-size:13.5px;
+    line-height:1.8;
+    color:#3C4550;
+    margin:0 0 14px;
+  }
+
+  /* 사진: 큰 슬라이드 형식 */
+  .photo-slider{
+    position:relative;
+    margin-top:14px;
+  }
+  .slider-viewport{
+    display:flex;
+    overflow-x:auto;
+    scroll-snap-type:x mandatory;
+    gap:0;
+    scrollbar-width:none;
+    -ms-overflow-style:none;
+    border-radius:2px;
+  }
+  .slider-viewport::-webkit-scrollbar{ display:none; }
+  .slide{
+    flex:0 0 100%;
+    scroll-snap-align:center;
+    background:#fff;
+    padding:8px 8px 14px;
+    box-shadow:0 6px 18px #00000022;
+  }
+  .slide img{
+    display:block;
+    width:100%;
+    aspect-ratio:4/3;
+    object-fit:cover;
+    cursor:zoom-in;
+    background:linear-gradient(135deg,#E4E8DE,#D3D8C9);
+  }
+  .slide figcaption{
+    font-family:var(--mono);
+    font-size:10.5px;
+    color:var(--muted);
+    text-align:center;
+    margin-top:8px;
+    letter-spacing:0.3px;
+  }
+  .slider-btn{
+    position:absolute;
+    top:calc(50% - 16px);
+    width:32px;
+    height:32px;
+    border-radius:50%;
+    border:1px solid var(--stripe-blue);
+    background:rgba(255,255,255,0.9);
+    color:var(--stripe-blue);
+    font-size:14px;
+    line-height:1;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .slider-btn.prev{ left:4px; }
+  .slider-btn.next{ right:4px; }
+  .slider-btn[hidden]{ display:none; }
+  .slider-dots{
+    display:flex;
+    justify-content:center;
+    gap:6px;
+    margin-top:10px;
+  }
+  .slider-dots span{
+    width:6px;
+    height:6px;
+    border-radius:50%;
+    background:#C9CDC0;
+  }
+  .slider-dots span.active{
+    background:var(--stripe-red);
+  }
+
+  /* 라이트박스 (클릭 시 확대 팝업) */
+  .lightbox{
+    position:fixed;
+    inset:0;
+    background:rgba(12,16,22,0.94);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    padding:28px;
+    opacity:0;
+    pointer-events:none;
+    transition:opacity .25s ease;
+    z-index:1000;
+  }
+  .lightbox.open{
+    opacity:1;
+    pointer-events:auto;
+  }
+  .lightbox img{
+    max-width:92vw;
+    max-height:78vh;
+    object-fit:contain;
+    box-shadow:0 10px 40px #00000055;
+  }
+  .lightbox figcaption{
+    font-family:var(--mono);
+    font-size:12px;
+    color:#E6E9E0;
+    margin-top:16px;
+    letter-spacing:0.3px;
+  }
+  .lightbox-close{
+    position:absolute;
+    top:20px;
+    right:24px;
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    border:1px solid #E6E9E0;
+    background:transparent;
+    color:#E6E9E0;
+    font-size:20px;
+    cursor:pointer;
+  }
+
+  /* 기도제목 */
+  .prayer-box{
+    background:#fff;
+    border:1px dashed var(--stripe-blue);
+    padding:15px 14px;
+    margin:4px 0 28px;
+  }
+  .prayer-box h3{
+    font-family:var(--mono);
+    font-size:11px;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    color:var(--stripe-blue);
+    margin:0 0 12px;
+  }
+  .prayer-box ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+  }
+  .prayer-box li{
+    font-size:13px;
+    line-height:1.8;
+    color:var(--ink);
+    padding-left:21px;
+    position:relative;
+    margin-bottom:6px;
+  }
+  .prayer-box li::before{
+    content:'';
+    position:absolute;
+    left:0;
+    top:4px;
+    width:11px;
+    height:11px;
+    border:1.5px solid var(--stripe-red);
+  }
+
+  /* 서명 */
+  .signature{
+    text-align:right;
+    margin-top:8px;
+  }
+  .signature .from{
+    font-family:var(--serif);
+    font-style:italic;
+    font-size:12px;
+    color:var(--muted);
+    margin-bottom:4px;
+  }
+  .signature .name{
+    font-family:var(--script);
+    font-size:25px;
+    color:var(--ink);
+    transform:rotate(-1.5deg);
+    display:inline-block;
+  }
+
+  @media (min-width:600px){
+    .page{ padding:40px 34px 48px; }
+    .letterhead{ margin-bottom:28px; }
+    .airmail-badge{ font-size:10px; padding:5px 9px; letter-spacing:1.5px; }
+    .postmark{ width:84px; height:84px; }
+    .postmark .country{ font-size:9px; letter-spacing:1px; }
+    .postmark .date{ font-size:11px; }
+    .postmark .kind{ font-size:8px; letter-spacing:1px; }
+    .title-block{ margin-bottom:26px; }
+    .eyebrow{ font-size:11px; margin-bottom:8px; }
+    h1{ font-size:32px; line-height:1.25; margin-bottom:12px; }
+    .sender{ font-size:13px; }
+    .greeting{ font-size:15px; line-height:1.85; padding-left:18px; margin-bottom:36px; }
+    .entry{ margin-bottom:34px; padding-bottom:30px; }
+    .entry h2{ font-size:18px; padding-left:12px; margin-bottom:10px; }
+    .entry p{ font-size:14px; line-height:1.85; margin-bottom:16px; }
+    .slide{ padding:14px 14px 20px; }
+    .slide figcaption{ font-size:11.5px; margin-top:10px; }
+    .slider-btn{ width:36px; height:36px; font-size:16px; top:calc(50% - 20px); }
+    .prayer-box{ padding:20px 22px; margin:6px 0 36px; }
+    .prayer-box h3{ font-size:12px; margin-bottom:14px; }
+    .prayer-box li{ font-size:13.5px; padding-left:24px; }
+    .prayer-box li::before{ width:12px; height:12px; top:5px; }
+    .signature .from{ font-size:13px; }
+    .signature .name{ font-size:30px; }
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    .entry{ opacity:1; transform:none; transition:none; }
+  }
+
+  /* 출력 전용 레이아웃: 슬라이더의 모든 사진을 문서 흐름에 표시 */
+  @media screen{
+    body{ padding-bottom:32px; }
+    .page{ margin:24px auto; }
+  }
+  @media print{
+    @page{ size:A4; margin:0; }
+    html,body{ width:210mm; margin:0; background:#fff; }
+    body{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    .print-toolbar,.slider-btn,.slider-dots,.lightbox{ display:none !important; }
+    .airmail-border{ height:3mm; print-color-adjust:exact; }
+    .page{ width:210mm; max-width:none; min-height:0; margin:0; padding:13mm 17mm 15mm; box-shadow:none; }
+    .entry{ opacity:1 !important; transform:none !important; transition:none !important; break-inside:avoid; page-break-inside:avoid; }
+    .entry h2{ break-after:avoid; page-break-after:avoid; }
+    .entry p{ orphans:3; widows:3; }
+    .photo-slider{ break-inside:avoid; page-break-inside:avoid; }
+    .slider-viewport{ display:block; overflow:visible; }
+    .slide{ width:100%; break-inside:avoid; box-shadow:none; border:1px solid #D8DCD2; margin:0 0 8mm; }
+    .slide img{ aspect-ratio:4/3; object-fit:contain; cursor:default; }
+    .prayer-box{ break-inside:avoid; page-break-inside:avoid; }
+    .signature{ break-inside:avoid; page-break-inside:avoid; }
+    a{ color:inherit; text-decoration:none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="print-toolbar"><button type="button" onclick="window.print()">인쇄 / PDF 저장</button></div>
+
+<div class="airmail-border"></div>
+
+<div class="page">
+
+  <div class="letterhead">
+    <div class="airmail-badge">Par Avion<br>By Air Mail</div>
+    <div class="postmark">
+      <div class="country">SRI LANKA</div>
+      <div class="date">2026.09</div>
+      <div class="kind">기도편지</div>
+    </div>
+  </div>
+
+  <!-- ===== 여기부터 매달 내용 ===== -->
+
+  <div class="title-block">
+    <div class="eyebrow">2026년 9월 · 스리랑카 선교 기도편지</div>
+    <h1>“너희는 세상의 소금이요 빛이라” </h1>
+    <div class="verse">(마태복음 5:13-16)</div>
+    <div class="sender"><span class="rule"></span>스리랑카 · 정승훈 이주연 선교사</div>
+  </div>
+
+  <p class="greeting">
+    사랑하는 안양교회 임용택 담임목사님과 성도님들께, 스리랑카에서 문안드립니다.
+    지난 7월과 8월에도 하나님께서 여러 만남과 사역을 허락하셨습니다. 감사한 소식과 함께 기도 제목을 나눕니다
+  </p>
+
+  <section class="entry">
+    <h2>안양교회 청년교구 국외선교팀 방문</h2>
+    <p>
+      7월 첫째 주에는 파송교회인 안양교회 청년교구 국외선교팀이 스리랑카를 방문하여 함께 사역했습니다.
+      캔디 지방의 교회를 방문하여 성경학교와 교제의 시간을 가졌는데, 특별히 이번 팀을 통해 하나님의 긍휼을 배울 수 있어 감사했습니다.
+      이 팀의 사역에 함께했던 미히리 감리사님과 프레딥 전도사님도 청년 팀이 가지고 있는 겸손함과 긍휼함에 감사함을 표현하셨습니다.
+      눈에 보이는 사역의 결과보다 현지인들의 삶을 바라보며 함께 아파하고 작은 필요에도 마음을 나누는 모습이 참 귀했습니다.
+      선교는 예수님의 마음으로 사람을 바라보는 것임을 다시 깨닫는 시간이었습니다.
+    </p>
+    <div class="photo-slider" data-slider>
+      <div class="slider-viewport">
+        <figure class="slide">
+          <img src="image/2026-09/temp_1788441070582.jpg" alt="리모델링 전" data-caption="리모델링 전">
+        </figure>
+      </div>
+      <button class="slider-btn prev" aria-label="이전 사진" type="button">‹</button>
+      <button class="slider-btn next" aria-label="다음 사진" type="button">›</button>
+      <div class="slider-dots"></div>
+    </div>
+  </section>
+
+  <section class="entry">
+    <h2>캔디 지방 크리켓 대회</h2>
+    <p>
+      7월 넷째 주에는 캔디 지방 교회들이 함께하는 크리켓 대회가 열렸습니다.
+      저도 교역자팀의 4번 타자로 경기에 참여했지만, 아쉽게도 1차 예선에서 탈락했습니다.
+      비록 경기에서는 좋은 결과를 얻지 못했지만, 함께 운동하고 교제하며 교회와 교역자들이 관계를 세워가는 귀한 시간이었습니다.
+    </p>
+    <div class="photo-slider" data-slider>
+      <div class="slider-viewport">
+        <figure class="slide">
+          <img src="image/2026-09/temp_1788441070571.jpg" alt="어머니 주일" data-caption="어머니 주일">
+        </figure>
+      </div>
+      <button class="slider-btn prev" aria-label="이전 사진" type="button" hidden></button>
+      <button class="slider-btn next" aria-label="다음 사진" type="button" hidden></button>
+      <div class="slider-dots"></div>
+    </div>
+  </section>
+
+  <section class="entry">
+    <h2>감뽈러 감리교회 설립 96주년</h2>
+    <p>
+      8월 첫째 주일에는 감뽈러 감리교회 설립 96주년 기념예배에 함께했습니다.
+      96년이라는 긴 시간 동안 한 지역에서 복음의 등불을 지켜온 교회를 보며 감사했습니다.
+      지난 세대의 믿음을 이어받아 다음 세대가 더욱 든든히 세워지고, 새로운 100년을 준비하는 교회가 되도록 기도해 주십시오.
+    </p>
+    <div class="photo-slider" data-slider>
+      <div class="slider-viewport">
+        <figure class="slide">
+          <img src="image/2026-09/temp_1788441070564.jpg" alt="어머니 주일" data-caption="어머니 주일">
+        </figure>
+      </div>
+      <button class="slider-btn prev" aria-label="이전 사진" type="button" hidden></button>
+      <button class="slider-btn next" aria-label="다음 사진" type="button" hidden></button>
+      <div class="slider-dots"></div>
+    </div>
+  </section>
+
+  <section class="entry">
+    <h2>스리랑카 감리교 연회와 새로운 섬김</h2>
+    <p>
+      8월 셋째 주간(19-23일)에는 스리랑카 감리교 연회가 있었습니다.
+      이번 연회에서 올해부터 선교위원회 총무로 섬기도록 선출되었습니다.
+      선교사들과 스리랑카 감리교단 사이에서 필요한 행정적인 업무를 돕고, 서로 원활하게 소통할 수 있도록 연결하는 역할입니다.
+      16년 동안 현장에서 선교사로 섬겨왔지만, 이제는 선교사들과 현지 교단을 함께 섬겨야 하는 새로운 책임을 맡게 되었습니다.
+      제가 이 직책을 권한으로 여기지 않고 하나님께서 맡겨 주신 섬김의 자리로 여기며 지혜와 겸손으로 잘 감당할 수 있도록 기도해 주십시오.
+    </p>
+    <div class="photo-slider" data-slider>
+      <div class="slider-viewport">
+        <figure class="slide">
+          <img src="image/2026-09/temp_1788441070568.jpg" alt="어머니 주일" data-caption="어머니 주일">
+        </figure>
+      </div>
+      <button class="slider-btn prev" aria-label="이전 사진" type="button" hidden></button>
+      <button class="slider-btn next" aria-label="다음 사진" type="button" hidden></button>
+      <div class="slider-dots"></div>
+    </div>
+  </section>
+
+  <section class="entry">
+    <h2>중부 연회 주일학교 캠프</h2>
+    <p>
+      8월 마지막 주간(29-30)에는 누워랠리야에서 중부 연회 주일학교 캠프가 열렸습니다.
+      여러 지역의 어린이들과 교사들이 200여명이 함께 모여 예배하고 말씀을 배우며 교제했습니다.
+      스리랑카 교회의 미래인 다음 세대가 말씀 안에서 잘 자라도록 섬기는 일이 얼마나 중요한지 다시 느끼는 시간이었습니다.
+      아이들의 마음에 심겨진 하나님의 말씀이 아름답게 열매 맺도록 기도해 주십시오.
+    </p>
+    <div class="photo-slider" data-slider>
+      <div class="slider-viewport">
+        <figure class="slide">
+          <img src="image/2026-09/temp_1788441070569.jpg" alt="어머니 주일" data-caption="어머니 주일">
+        </figure>
+      </div>
+      <button class="slider-btn prev" aria-label="이전 사진" type="button" hidden></button>
+      <button class="slider-btn next" aria-label="다음 사진" type="button" hidden></button>
+      <div class="slider-dots"></div>
+    </div>
+  </section>
+
+  <div class="prayer-box">
+    <h3>기도제목</h3>
+    <ul>
+      <li>찬영, 호영, 세영을 위해
+        <p>세 자녀 찬영, 호영, 세영이 하나님을 지식으로만 아는 것이 아니라, 예수님을 인격적으로 만나는 은혜를 경험하도록 기도해 주세요.
+          각자의 삶 가운데 주님께서 찾아오셔서 믿음이 굳게 세워지고, 하나님을 자신의 주님으로 고백하게 되기를 소망합니다.</p>
+      </li>
+      <li>캔디 지방 전교인 야유회를 위해
+        <p>9월 19일에는 캔디 지방 전교인 야유회가 예정되어 있습니다.
+          캔디 지방 다섯 교회의 성도들이 함께 모여 예배하고 교제하는 시간이 될 것입니다.
+          모든 일정 가운데 안전을 지켜 주시고, 교회와 성도들이 더욱 하나 되는 귀한 시간이 되도록 기도해 주세요.</p>
+      </li>
+      <li>종교 비자 연장을 위해
+        <p>11월 2일까지 종교 비자 연장을 준비하고 있습니다.
+          모든 행정 절차가 순조롭게 진행되어 비자가 잘 연장되고, 앞으로도 하나님께서 허락하시는 동안 이 땅에서 복음을 전하며 섬길 수 있도록 기도해 주세요.</p>
+      </li>
+      <li>미히리 감리사님의 회복을 위해
+        <p>미히리 감리사님의 건강한 회복을 위해 기도해 주세요.
+          치료의 모든 과정 가운데 하나님께서 함께하시고, 몸과 마음이 속히 회복되도록 기도해 주십시오. 함께 기도해 주십시오</p>
+      </li>
+    </ul>
+  </div>
+
+  <p style="font-size:13.5px; line-height:1.85; color:#3C4550;">
+    사랑하는 기도 동역자 여러분,
+    16년의 선교 여정을 돌아보면 제가 무엇인가를 이루었다기보다 하나님께서 이 땅에서 일하셨다는 고백을 하게 됩니다.
+    때로는 열매가 보이지 않을 때도 있었지만, 하나님께서는 한 번도 우리를 떠나지 않으셨고 함께 기도하는 사람들을 붙여 주셨습니다.
+    스리랑카의 교회들이 더욱 건강하게 세워지고, 다음 세대가 예수 그리스도를 인격적으로 만나며, 이 땅에 하나님의 나라가 아름답게 세워지기를 소망합니다.
+    늘 기도로 함께해 주시는 모든 분들께 진심으로 감사드립니다.
+  </p>
+
+  <div class="signature">
+    <div class="from">아름다운 땅에서 기도의 빚을 지고 살아가는</div>
+    <div class="name">정승훈 이주연 (찬영, 호영, 세영) 선교사 드림</div>
+  </div>
+
+  <!-- ===== 여기까지 매달 내용 ===== -->
+
+</div>
+
+<div class="airmail-border"></div>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" id="lightboxClose" aria-label="닫기" type="button">×</button>
+  <img id="lightboxImg" src="" alt="">
+  <figcaption id="lightboxCaption"></figcaption>
+</div>
+
+<script>
+  var entries = document.querySelectorAll('.entry');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(items){
+      items.forEach(function(item){
+        if (item.isIntersecting) {
+          item.target.classList.add('visible');
+          io.unobserve(item.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    entries.forEach(function(el){ io.observe(el); });
+  } else {
+    entries.forEach(function(el){ el.classList.add('visible'); });
+  }
+
+  // ── 사진 슬라이더: 넘기기 버튼 + 점 표시 ──
+  document.querySelectorAll('[data-slider]').forEach(function(slider){
+    var viewport = slider.querySelector('.slider-viewport');
+    var slides = viewport.querySelectorAll('.slide');
+    var prevBtn = slider.querySelector('.slider-btn.prev');
+    var nextBtn = slider.querySelector('.slider-btn.next');
+    var dotsWrap = slider.querySelector('.slider-dots');
+
+    if (slides.length <= 1) {
+      if (prevBtn) prevBtn.hidden = true;
+      if (nextBtn) nextBtn.hidden = true;
+      return;
+    }
+
+    slides.forEach(function(_, i){
+      var dot = document.createElement('span');
+      if (i === 0) dot.classList.add('active');
+      dotsWrap.appendChild(dot);
+    });
+    var dots = dotsWrap.querySelectorAll('span');
+
+    function updateDots(){
+      var index = Math.round(viewport.scrollLeft / viewport.clientWidth);
+      dots.forEach(function(d, i){ d.classList.toggle('active', i === index); });
+    }
+
+    prevBtn.addEventListener('click', function(){
+      viewport.scrollBy({ left: -viewport.clientWidth, behavior: 'smooth' });
+    });
+    nextBtn.addEventListener('click', function(){
+      viewport.scrollBy({ left: viewport.clientWidth, behavior: 'smooth' });
+    });
+    viewport.addEventListener('scroll', function(){
+      window.clearTimeout(viewport._t);
+      viewport._t = window.setTimeout(updateDots, 80);
+    });
+  });
+
+  // ── 라이트박스: 사진 클릭 시 크게 보기 ──
+  var lightbox = document.getElementById('lightbox');
+  var lightboxImg = document.getElementById('lightboxImg');
+  var lightboxCaption = document.getElementById('lightboxCaption');
+  var lightboxClose = document.getElementById('lightboxClose');
+
+  function openLightbox(src, caption){
+    lightboxImg.src = src;
+    lightboxImg.alt = caption || '';
+    lightboxCaption.textContent = caption || '';
+    lightbox.classList.add('open');
+    lightbox.setAttribute('aria-hidden', 'false');
+  }
+  function closeLightbox(){
+    lightbox.classList.remove('open');
+    lightbox.setAttribute('aria-hidden', 'true');
+    lightboxImg.src = '';
+  }
+
+  document.querySelectorAll('.slide img').forEach(function(img){
+    img.addEventListener('click', function(){
+      openLightbox(img.src, img.dataset.caption || img.alt);
+    });
+  });
+  lightboxClose.addEventListener('click', closeLightbox);
+  lightbox.addEventListener('click', function(e){
+    if (e.target === lightbox) closeLightbox();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') closeLightbox();
+  });
+</script>
+
+</body>
+</html>
